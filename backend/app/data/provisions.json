@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-26",
+  "sources": {
+    "HC": {
+      "name": "IRDAI Master Circular on Health Insurance Business, 29 May 2024",
+      "reference": "IRDAI/HLT/CIR/PRO/84/5/2024",
+      "url": "https://irdai.gov.in/health-dept"
+    },
+    "OR": {
+      "name": "Insurance Ombudsman Rules, 2017 (as amended to 9 November 2023)",
+      "reference": "G.S.R. 413(E), last amended by G.S.R. 828(E)",
+      "url": "https://www.cioins.co.in/OmbudsmanRules2017"
+    },
+    "PP": {
+      "name": "IRDAI Master Circular on Protection of Policyholders' Interests, 5 September 2024",
+      "reference": "IRDAI/PP&GR/CIR/MISC/117/9/2024",
+      "url": "https://irdai.gov.in/"
+    },
+    "PR": {
+      "name": "IRDAI (Insurance Products) Regulations, 2024",
+      "reference": "In force from 1 April 2024",
+      "url": "https://irdai.gov.in/"
+    }
+  },
+  "provisions": [
+    {"id": "HC-8", "source": "HC", "clause": "Chapter I, para 8", "title": "Grace period for renewal", "text": "A policyholder has a grace period of 30 days to pay the premium when it is paid quarterly, half-yearly or annually, and 15 days when it is paid monthly. If the policy is renewed within the grace period, the credits already earned are protected, including waiting periods and the moratorium period.", "checked": "official"},
+    {"id": "HC-9", "source": "HC", "clause": "Chapter I, para 9", "title": "Cover during the grace period", "text": "If the premium is paid in instalments during the policy period, cover continues during the grace period as well.", "checked": "official"},
+    {"id": "HC-12", "source": "HC", "clause": "Chapter I, para 12(d)", "title": "Credits carry over when you port", "text": "A policyholder who ports to another insurer is entitled to transfer the credits gained under the earlier policy, including waiting periods for pre-existing and specific diseases and the moratorium period, up to the earlier sum insured.", "checked": "official"},
+    {"id": "HC-13", "source": "HC", "clause": "Chapter I, para 13", "title": "Claims cannot be contested after 60 months", "text": "After 60 months of continuous coverage (the moratorium period), a health policy or claim cannot be contested for non-disclosure or misrepresentation, except where fraud is established. Credits from ported and migrated policies count towards the 60 months.", "checked": "official"},
+    {"id": "HC-15", "source": "HC", "clause": "Chapter I, para 15(b)", "title": "Cashless decision within one hour", "text": "The insurer must decide a request for cashless authorisation immediately, and in no more than one hour from receiving it.", "checked": "official"},
+    {"id": "HC-16", "source": "HC", "clause": "Chapter I, para 16", "title": "Discharge approval within three hours", "text": "The insurer must give final authorisation within three hours of the hospital's discharge request. If it takes longer, the insurer must bear any extra amount the hospital charges.", "checked": "official"},
+    {"id": "HC-17a", "source": "HC", "clause": "Chapter I, para 17(a)", "title": "A committee must approve every rejection", "text": "No claim may be repudiated without the approval of the insurer's Product Management Committee or its three-member Claims Review Committee.", "checked": "official"},
+    {"id": "HC-17b", "source": "HC", "clause": "Chapter I, para 17(b)", "title": "The insurer must point to the exact policy term", "text": "When a claim is repudiated or partly disallowed, the insurer must give the claimant full details, with reference to the specific terms and conditions of the policy document.", "checked": "official"},
+    {"id": "HC-17c", "source": "HC", "clause": "Chapter I, para 17(c)", "title": "The insurer collects documents from the hospital", "text": "Once a claim is intimated, the insurer or its third party administrator must collect the required documents from the hospital. The policyholder is not required to submit them.", "checked": "official"},
+    {"id": "HC-19", "source": "HC", "clause": "Chapter I, para 19", "title": "Grievance replies must name the Ombudsman", "text": "The insurer's reply to a grievance must include the contact details of the Insurance Ombudsman to whom the complaint can be escalated.", "checked": "official"},
+    {"id": "HC-20", "source": "HC", "clause": "Chapter I, para 20", "title": "Penalty for ignoring an Ombudsman award", "text": "The insurer must comply with an Ombudsman award within 30 days of receiving it. If it does not, it must pay the complainant a penalty of Rs 5,000 per day, in addition to penal interest.", "checked": "official"},
+    {"id": "OR-14-1", "source": "OR", "clause": "Rule 14(1) and 14(2)", "title": "Who can complain, and where", "text": "A person with a grievance against an insurer, or their legal heir, nominee or assignee, may complain in writing, by email or online to the Ombudsman for the area of the insurer's office or of their own residence.", "checked": "official"},
+    {"id": "OR-14-3a", "source": "OR", "clause": "Rule 14(3)(a)", "title": "Write to the insurer first", "text": "A complaint to the Ombudsman is allowed only after a written representation to the insurer has been rejected, has gone unanswered for one month, or has received a reply the complainant is not satisfied with.", "checked": "official"},
+    {"id": "OR-14-3b", "source": "OR", "clause": "Rule 14(3)(b)", "title": "One year to go to the Ombudsman", "text": "The complaint must be made within one year of the insurer's rejection of, or unsatisfactory decision on, the representation, or within one year after a month has passed without a reply.", "checked": "official"},
+    {"id": "OR-14-4", "source": "OR", "clause": "Rule 14(4)", "title": "Delay can be excused", "text": "The Ombudsman may condone a delay in complaining where considered necessary, after hearing the insurer's objections and recording reasons.", "checked": "official"},
+    {"id": "OR-14-5", "source": "OR", "clause": "Rule 14(5)", "title": "Not alongside a court case", "text": "The Ombudsman cannot take a complaint on a matter that is pending before, or has been decided by, a court, consumer forum or arbitrator.", "checked": "official"},
+    {"id": "OR-17-3", "source": "OR", "clause": "Rule 17(3)", "title": "Awards are capped at Rs 50 lakh", "text": "The Ombudsman may award compensation up to the loss suffered, and not more than Rs 50 lakh including relevant expenses.", "checked": "official"},
+    {"id": "OR-17-4", "source": "OR", "clause": "Rule 17(4)", "title": "Award within three months", "text": "The Ombudsman must pass an award within three months of receiving everything required from the complainant.", "checked": "official"},
+    {"id": "OR-17-8", "source": "OR", "clause": "Rule 17(6) and 17(8)", "title": "The award binds the insurer", "text": "An Ombudsman's award is binding on the insurer, which must comply within 30 days of receiving it.", "checked": "official"},
+    {"id": "PP-DOC", "source": "PP", "clause": "Claims provisions", "title": "No rejection only for missing papers or late intimation", "text": "A claim should not be rejected or closed only because documents are wanting or because the claim was intimated late.", "checked": "reported"},
+    {"id": "PR-PED", "source": "PR", "clause": "Schedule III", "title": "Pre-existing disease waiting period capped at 36 months", "text": "For products under the 2024 regulations, the waiting period for pre-existing diseases cannot exceed 36 months of continuous coverage. The earlier limit was 48 months.", "checked": "reported"}
+  ]
+}

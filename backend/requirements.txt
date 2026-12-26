@@ -1,0 +1,13 @@
+fastapi==0.168.5
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.5
+python-multipart==0.0.37
+pypdfium2==5.16.0
+numpy==2.5.5
+onnxruntime==1.32.0
+tokenizers==0.23.3
+huggingface-hub==2.8.0
+anthropic==2.25.0
+python-docx==1.2.0
