@@ -1,0 +1,256 @@
+ped_nondisclosure	The insured had a history of hypertension for six years which was not disclosed in the proposal form.
+ped_nondisclosure	On scrutiny of the hospital records it is observed that the patient is a known case of diabetes mellitus since 2015, and this material fact was not declared at the time of taking the policy.
+ped_nondisclosure	Your claim is repudiated on account of non-disclosure of material facts.
+ped_nondisclosure	The proposer answered No to the question on past illness although treatment for asthma was already being taken.
+ped_nondisclosure	We find misrepresentation of health status in the proposal form and hence the claim is not admissible.
+ped_nondisclosure	Suppression of previous cardiac history while purchasing the policy renders the contract void.
+ped_nondisclosure	The heart ailment existed prior to policy inception and was concealed from the company.
+ped_nondisclosure	As per the discharge summary the insured underwent thyroid surgery in 2012, which was never informed to us at the time of proposal.
+ped_nondisclosure	The policy stands cancelled due to wrong declaration of medical history.
+ped_nondisclosure	Had the correct health information been given, the company would not have issued the policy on the same terms.
+ped_nondisclosure	The duty of good faith was breached because the member withheld details of earlier kidney treatment.
+ped_nondisclosure	Investigation revealed that the insured was on medication for epilepsy before buying the policy and did not mention it.
+ped_nondisclosure	Claim denied under the disclosure to information norm, since past hospitalisation was not reported in the application.
+ped_nondisclosure	Incorrect answers were given to the medical questionnaire about existing liver disease.
+ped_nondisclosure	The insured person failed to reveal a prior diagnosis of tuberculosis while applying for cover.
+ped_nondisclosure	Policy is void ab initio and premium forfeited owing to non declaration of pre-existing illness.
+ped_nondisclosure	Family physician's note confirms long standing high blood pressure which you did not state in your application.
+ped_nondisclosure	There is a clear case of hiding pre-existing ailment from the insurer.
+ped_nondisclosure	The ailment was within the knowledge of the insured at the time of proposal but was not brought to our notice.
+ped_nondisclosure	We regret that the claim cannot be paid as smoking and COPD history was suppressed in the proposal.
+ped_waiting	The ailment is a pre-existing disease and the waiting period of 36 months has not been completed.
+ped_waiting	Expenses related to pre-existing diseases are excluded until the expiry of 48 months of continuous coverage.
+ped_waiting	Since the policy is in its second year, treatment for the declared diabetes is not yet payable.
+ped_waiting	Complications arising from a pre-existing condition are covered only after three continuous policy years.
+ped_waiting	The present hospitalisation is a complication of declared hypertension, for which the pre-existing disease waiting period still applies.
+ped_waiting	Pre-existing disease exclusion is applicable as this is the first year of the policy.
+ped_waiting	The claim falls within the PED waiting period and is hence not payable.
+ped_waiting	Chronic kidney disease declared by you at inception will be covered after 36 months; the claim is therefore declined.
+ped_waiting	The condition for which treatment was taken pre-dates the policy and the exclusion period for such diseases is still running.
+ped_waiting	As you have completed only 14 months, pre-existing ailments are not covered as on date.
+ped_waiting	Claim rejected under Excl01, pre-existing diseases.
+ped_waiting	Heart disease was declared in the proposal and will be covered only after the pre-existing disease waiting period is over.
+ped_waiting	The waiting period for declared conditions has not elapsed on the date of admission.
+ped_waiting	The policy covers pre-existing illnesses from the fourth year onwards and the present claim is in the third year.
+ped_waiting	Direct complications of a pre-existing disease are not payable during the waiting period.
+ped_waiting	The insured is a known diabetic as declared and diabetic foot treatment is excluded for the first three years.
+ped_waiting	Your declared asthma attracts a waiting period which is yet to be served.
+ped_waiting	PED waiting period not completed hence cashless denied.
+specific_waiting	Cataract surgery is subject to a waiting period of 24 months from policy inception.
+specific_waiting	Treatment of hernia is not covered during the first two years of the policy.
+specific_waiting	Joint replacement surgery has a specific waiting period of two years which is not completed.
+specific_waiting	The procedure is listed under specified diseases with a 24 month waiting period.
+specific_waiting	Claim for removal of gall bladder stones falls under the two year exclusion list.
+specific_waiting	Kidney stone treatment is payable only after 24 months of continuous coverage.
+specific_waiting	Hysterectomy for fibroids is excluded in the first two policy years as per the specified procedure waiting period.
+specific_waiting	Piles and fissure surgery come under the list of ailments having a waiting period of one year.
+specific_waiting	Rejected under Excl02, specified disease or procedure waiting period.
+specific_waiting	Benign prostatic hypertrophy is covered only from the third year.
+specific_waiting	Tonsillectomy and sinusitis surgery are not payable within the first 24 months.
+specific_waiting	The surgery undergone for varicose veins is in the list of named ailments that are covered after two years.
+specific_waiting	Your policy began eleven months ago whereas knee replacement is covered only after two years.
+specific_waiting	Internal prolapsed disc is one of the listed conditions with a two-year wait.
+specific_waiting	The listed illness waiting period applies to gastric ulcers and the claim is premature.
+specific_waiting	Osteoarthritis being a specified disease, benefits commence only after completion of 24 months.
+specific_waiting	Removal of cysts and benign tumours is subject to the specific disease waiting period.
+specific_waiting	Deviated nasal septum correction not covered in the initial two years.
+initial_waiting	Any illness contracted within 30 days of the commencement of the policy is not covered.
+initial_waiting	The hospitalisation took place within the first thirty days of the policy.
+initial_waiting	The claim is not payable as the disease manifested on the 12th day after the policy start date.
+initial_waiting	The initial waiting period of 30 days applies to all illnesses except accidents.
+initial_waiting	Rejected under Excl03, 30-day waiting period.
+initial_waiting	The insured was admitted with dengue within a month of the policy being issued.
+initial_waiting	Fever started before completion of the initial cooling-off period of the policy.
+initial_waiting	Since the policy commenced on 1 June and admission was on 20 June, the initial waiting period is attracted.
+initial_waiting	Treatment in the first month of cover is excluded other than for accidental injury.
+initial_waiting	The first 30 days exclusion operates and the claim is therefore inadmissible.
+initial_waiting	Symptoms began in the initial thirty day period of a fresh policy.
+initial_waiting	New policy, illness within initial waiting period, claim denied.
+initial_waiting	No liability arises for sickness occurring in the opening 30 days of insurance.
+initial_waiting	The policy was only two weeks old when the infection was diagnosed, and illness this early is not covered.
+not_necessary	The admission was primarily for investigation and evaluation and no active treatment was given.
+not_necessary	The patient could have been managed on an outpatient basis and hospitalisation was not required.
+not_necessary	Our medical team is of the opinion that the hospitalisation was not medically necessary.
+not_necessary	Vitals were stable throughout and only oral medicines were administered.
+not_necessary	The treatment given does not justify inpatient admission.
+not_necessary	Hospitalisation was for diagnostic tests such as MRI and blood investigations only.
+not_necessary	Claim rejected under Excl04, investigation and evaluation.
+not_necessary	The condition did not warrant admission and could be treated on OPD basis.
+not_necessary	There is no evidence of any line of treatment that required a hospital bed.
+not_necessary	The stay was for observation alone and the expenses are not payable.
+not_necessary	Indoor case papers do not support the need for admission.
+not_necessary	Admission appears to be for a routine health check up.
+not_necessary	The severity of illness did not meet the criteria for inpatient care.
+not_necessary	The panel doctor opines that the prolonged stay was unwarranted as the patient was haemodynamically stable.
+not_necessary	Treatment was conservative and could have been given at home.
+not_necessary	Medical necessity for admission is not established.
+excluded_treatment	Cosmetic or plastic surgery is a permanent exclusion under the policy.
+excluded_treatment	Expenses for infertility and IVF treatment are not covered.
+excluded_treatment	Treatment for obesity and weight reduction surgery is excluded.
+excluded_treatment	LASIK for correction of refractive error is not payable under this policy.
+excluded_treatment	Dental treatment is excluded unless necessitated by an accident.
+excluded_treatment	Maternity expenses are not covered under your plan.
+excluded_treatment	The injury was sustained while under the influence of alcohol and is therefore excluded.
+excluded_treatment	Treatment arising from participation in adventure sports is a standard exclusion.
+excluded_treatment	Self inflicted injury is not covered.
+excluded_treatment	Rhinoplasty was done to improve appearance and falls under general exclusions.
+excluded_treatment	Hearing aids and spectacles are permanently excluded items of treatment.
+excluded_treatment	Rejected under Excl08, cosmetic or plastic surgery.
+excluded_treatment	Rest cure and rehabilitation are outside the scope of cover.
+excluded_treatment	Liver damage due to alcohol abuse falls under the exclusion for substance abuse.
+excluded_treatment	Gender change treatment is not admissible under the terms.
+excluded_treatment	Hair transplant and skin rejuvenation procedures are not covered by health insurance.
+excluded_treatment	The treatment undergone is listed among the permanent exclusions of the policy.
+excluded_treatment	Congenital external defects are excluded from the scope of the policy.
+unproven_treatment	The therapy administered is experimental and not established by medical evidence.
+unproven_treatment	Unproven treatments are excluded as per Excl16.
+unproven_treatment	Stem cell injection for the knee is considered investigational.
+unproven_treatment	The drug was used off label without approval for this indication.
+unproven_treatment	The procedure is not a standard line of treatment supported by significant medical documentation.
+unproven_treatment	Platelet rich plasma therapy is treated as an unproven treatment.
+unproven_treatment	The modality used lacks acceptance in peer reviewed medical literature.
+unproven_treatment	Ozone therapy and similar experimental procedures are not payable.
+unproven_treatment	The immunotherapy given is under clinical trial and hence not covered.
+unproven_treatment	This technique has not been recognised by any medical authority and is regarded as experimental.
+unproven_treatment	Enhanced external counter pulsation is not an accepted treatment and is inadmissible.
+unproven_treatment	Treatment whose efficacy is not proven is outside policy coverage.
+documents_missing	Despite reminders, the original bills and discharge summary were not submitted.
+documents_missing	The claim is closed for want of documents.
+documents_missing	Non submission of indoor case papers has led to closure of your claim.
+documents_missing	You have not replied to our query letter asking for the pharmacy invoices.
+documents_missing	Required documents were not received within the stipulated time.
+documents_missing	Claim file closed as deficiency letter remained unanswered.
+documents_missing	The first consultation papers requested by us are still pending.
+documents_missing	We are unable to process the claim in the absence of investigation reports and payment receipts.
+documents_missing	Cancelled cheque and KYC were not furnished, hence the file is treated as no claim.
+documents_missing	Three reminders were sent for additional documents but no response has been received.
+documents_missing	Repudiated due to incomplete documentation.
+documents_missing	The hospital records called for have not been provided to us till date.
+documents_missing	Since the information sought was not supplied, the claim is rejected.
+documents_missing	Pending submission of prescription copies and implant sticker the claim has been closed.
+late_intimation	The claim was not intimated within 24 hours of admission.
+late_intimation	Intimation of hospitalisation was received after discharge, in violation of policy conditions.
+late_intimation	There is an unexplained delay of 45 days in filing the reimbursement claim.
+late_intimation	The claim papers were submitted beyond 30 days from the date of discharge.
+late_intimation	You did not notify the company about the planned surgery 48 hours in advance.
+late_intimation	Late intimation of the claim has prejudiced our right to investigate.
+late_intimation	The claim is time barred as it was lodged after the permitted period.
+late_intimation	We were informed of the hospitalisation only ten days later.
+late_intimation	Condition on notice of claim was not complied with.
+late_intimation	Reimbursement request filed belatedly without any valid reason for the delay.
+late_intimation	Delay in informing the TPA about emergency admission makes the claim inadmissible.
+late_intimation	The claim form reached us long after the submission deadline.
+policy_lapsed	The policy had lapsed due to non payment of renewal premium on the date of admission.
+policy_lapsed	The policy was not in force at the time of hospitalisation.
+policy_lapsed	There was a break in insurance because renewal was done after the due date.
+policy_lapsed	The date of loss falls outside the policy period.
+policy_lapsed	Your renewal premium cheque was dishonoured and cover ceased.
+policy_lapsed	The policy expired on 31 March and was renewed on 10 April; the admission in between is not covered.
+policy_lapsed	No valid insurance existed on the date of treatment.
+policy_lapsed	The instalment premium remained unpaid and the policy stood terminated.
+policy_lapsed	Hospitalisation occurred during the gap between expiry and renewal.
+policy_lapsed	The member's name was not active in the policy on the admission date.
+policy_lapsed	Coverage had come to an end before the treatment started.
+policy_lapsed	The policy was discontinued for want of premium.
+deduction	Room rent exceeded the eligible limit, therefore proportionate deductions were made on associated charges.
+deduction	Consumables such as gloves, syringes and masks are not payable.
+deduction	A co-payment of 20 percent has been applied on the admissible amount.
+deduction	The amount in excess of the cataract sub-limit has been disallowed.
+deduction	Non medical expenses of Rs 14,500 have been deducted from the bill.
+deduction	Surgeon fees were restricted to reasonable and customary charges.
+deduction	The sum insured has been exhausted and the balance amount is not payable.
+deduction	Deductible of Rs 50,000 applied as per policy schedule.
+deduction	ICU charges are capped at two percent of the sum insured per day.
+deduction	We have settled the claim partially after deducting administrative and registration charges.
+deduction	The hospital bill was reduced as per agreed tariff and policy limits.
+deduction	Ambulance charges are payable only up to Rs 2,000 and the rest is disallowed.
+deduction	You opted for a higher room category than eligible, so other expenses were reduced in the same ratio.
+deduction	Disallowed amount pertains to items listed as non payable by the regulator.
+deduction	Pre and post hospitalisation medicines were partly disallowed as over the limit.
+facility	The hospital does not meet the policy definition of a hospital as it has fewer than ten beds.
+facility	Treatment was taken at a provider that has been excluded by the company.
+facility	The hospitalisation was for less than 24 hours and is not a listed day care procedure.
+facility	The nursing home is not registered with the local authorities.
+facility	The establishment does not have round the clock qualified nursing staff.
+facility	Hospital is blacklisted and claims from excluded providers are not admissible.
+facility	Minimum 24 hours of inpatient stay was not completed.
+facility	Treatment was given at a clinic that does not have an operation theatre or registered inpatient beds.
+facility	Rejected under Excl11, excluded providers.
+facility	The duration of stay was only nine hours, which does not satisfy the definition of hospitalisation.
+facility	The facility where you were treated is a delisted hospital.
+facility	The AYUSH centre is not a recognised hospital as defined in the policy.
+none	We refer to your claim submitted under the above policy.
+none	Thank you for choosing us as your health insurance partner.
+none	We have carefully reviewed the documents submitted by you.
+none	Please feel free to contact our customer care on the toll free number.
+none	If you are not satisfied with this decision you may approach the Insurance Ombudsman.
+none	We regret to inform you that we are unable to accept your claim.
+none	The patient was admitted to City Care Hospital on 12 March 2024 with fever.
+none	In view of the above, we express our inability to pay the claim.
+none	Assuring you of our best services at all times.
+none	This is a system generated letter and does not require a signature.
+none	Claim number and policy number are mentioned above for your reference.
+none	Dear Sir or Madam, subject: decision on your health claim.
+none	The company reserves its right to raise additional grounds.
+none	You may write to our grievance officer at the address given below.
+none	Your policy provides cover for hospitalisation expenses up to the sum insured.
+none	The claim was registered with us and assigned to a claims officer.
+none	Yours sincerely, Manager, Health Claims.
+none	The relevant policy term reads as follows.
+none	We wish the patient a speedy recovery.
+none	Total bill amount was Rs 2,45,000 and the claim was received through the hospital.
+none	Date of admission 4 May 2023, date of discharge 9 May 2023.
+none	Hence the claim stands repudiated.
+none	The insured underwent surgery and was discharged in stable condition.
+none	Kindly quote the claim number in all future correspondence.
+none	Our decision is based on the terms and conditions of the policy.
+none	You have been insured with us since 5 June 2019 under a family floater plan.
+ped_nondisclosure	Hypertension for eight years as per hospital notes, not declared in the proposal form, repudiate.
+ped_nondisclosure	Not declared at proposal, history of coronary artery disease found in old records.
+ped_nondisclosure	The proposal form is silent about the spinal problem for which you had already consulted a doctor.
+ped_nondisclosure	Arthritis was present before the policy and the insured kept quiet about it on the form.
+ped_waiting	Policy year 2, declared pre-existing disease, 36 months waiting period running, not payable.
+ped_waiting	You informed us of your blood pressure when you joined, but cover for it starts only later.
+specific_waiting	Shoulder replacement claimed in month nine, eligible only from month twenty five.
+specific_waiting	Hernia repair, 24 months waiting period not completed, rejected.
+specific_waiting	Eye lens surgery cannot be claimed until two renewals are over.
+specific_waiting	Operations for glaucoma become payable only in the third policy year.
+initial_waiting	Policy incepted 5 August, date of admission 21 August, 30 days waiting period attracted.
+initial_waiting	The illness began in the very first weeks of the new policy, before the 30 days were over.
+initial_waiting	Patient fell sick eleven days after cover began, only accidents are payable that early.
+not_necessary	The case sheet shows only scans, blood tests and monitoring.
+not_necessary	Patient stable, mainly investigations done, admission not justified.
+not_necessary	We find nothing in the records apart from laboratory work and imaging.
+not_necessary	The complaint was minor and a clinic consultation was enough.
+excluded_treatment	Injuries sustained in a drunken state are excluded.
+excluded_treatment	The patient had consumed liquor before the accident and the policy excludes such cases.
+excluded_treatment	Injury during paragliding, hazardous sports exclusion applies.
+excluded_treatment	Rock climbing, bungee jumping and scuba injuries are excluded activities.
+excluded_treatment	Weight loss surgery, permanent exclusion.
+documents_missing	Deficiency not cleared within the time allowed, no claim.
+documents_missing	Our letter calling for papers remains unanswered and the documents are outstanding.
+documents_missing	We are awaiting the case papers and the bill break-up, without which the claim cannot proceed.
+documents_missing	Query raised thrice, no reply, file closed.
+documents_missing	The papers we called for have still not come.
+late_intimation	The bills were sent to us two months after discharge.
+late_intimation	Reimbursement papers reached us well after the patient had gone home, beyond the allowed days.
+late_intimation	Notice of admission given six days after admission, the clause requires 24 hours.
+late_intimation	We learnt of the surgery only after it was over.
+policy_lapsed	Policy expired 14 February, admission 20 February, renewed 25 February, no cover on the date of admission.
+policy_lapsed	The bank returned your premium payment and insurance stopped from that day.
+deduction	Room rent limit 5000 per day, opted 9000, proportionate deduction applied.
+deduction	You must bear a share of every claim yourself under the co-pay condition for senior citizens.
+deduction	One tenth of each claim is borne by the insured under the plan.
+deduction	The hospital charged more than the agreed package rate and the excess was cut.
+deduction	There is a maximum limit for this surgery and we have paid up to that limit.
+facility	Less than 24 hours stay, not in the day care list.
+facility	The hospital's registration had expired and it was not a valid hospital under the policy.
+facility	The licence of the nursing home was not valid when treatment was given.
+none	The matter was examined by our medical team and claims department.
+none	A copy of this letter is being sent to the hospital.
+none	The patient was treated by Dr. Sharma for chest pain.
+none	You bought this policy through our agent and it has been renewed regularly.
+none	The wording of the clause is reproduced below.
+none	Room category, bills and reports have been seen by us.
+none	We trust you will appreciate our position.
+none	Your claim has been examined and our decision is given below.

@@ -1,0 +1,62 @@
+KALPANIK GENERAL INSURANCE (fictional)
+Parivar Health Shield: Policy Wording
+This is a sample document written for demonstration. Kalpanik General Insurance does not exist.
+
+SECTION 1: PREAMBLE
+1.1 Operating clause. The Company will pay reasonable and customary medical expenses incurred by the Insured Person during the Policy Period, up to the Sum Insured, subject to the terms, conditions, waiting periods and exclusions of this Policy.
+
+SECTION 2: DEFINITIONS
+2.1 Accident means a sudden, unforeseen and involuntary event caused by external, visible and violent means.
+2.2 Hospital means an institution established for inpatient care and day care treatment, registered with the local authorities where required, which has qualified nursing staff round the clock, at least 10 inpatient beds in towns with a population below 10,00,000 and at least 15 inpatient beds elsewhere, a qualified medical practitioner in charge round the clock, and a fully equipped operation theatre where surgery is carried out.
+2.3 Hospitalisation means admission in a Hospital for a minimum of 24 consecutive inpatient care hours, except for the procedures and treatments listed as day care, where admission may be for less than 24 hours.
+2.4 Medically Necessary Treatment means any treatment, test, medication or stay in hospital which is required for the medical management of the illness or injury suffered by the Insured, does not exceed the level of care necessary to provide safe and adequate treatment, has been prescribed by a medical practitioner, and conforms to professional standards widely accepted in medical practice.
+2.5 Pre-Existing Disease means any condition, ailment, injury or disease that is diagnosed by a physician, or for which medical advice or treatment was recommended by or received from a physician, not more than 36 months prior to the date of commencement of the Policy.
+2.6 Grace Period means the period of 30 days immediately following the premium due date during which payment can be made to renew the Policy without loss of continuity benefits such as waiting periods and coverage of pre-existing diseases.
+2.7 Day Care Treatment means medical treatment or a surgical procedure undertaken under anaesthesia in a hospital or day care centre in less than 24 hours because of technological advancement, and which would otherwise have required hospitalisation of more than 24 hours.
+
+SECTION 3: BENEFITS
+3.1 Inpatient treatment. The Company covers room rent, nursing, intensive care, surgeon, anaesthetist, consultant fees, medicines, operation theatre charges and diagnostic procedures during Hospitalisation.
+3.2 Room rent limit. Room rent is covered up to one percent of the Sum Insured per day for a normal room and two percent of the Sum Insured per day for an intensive care unit. If the Insured Person chooses a higher room category, associated medical expenses will be reduced in the same proportion. This proportionate reduction does not apply to the cost of medicines, consumables, implants, medical devices and diagnostics.
+3.3 Pre-hospitalisation expenses. Medical expenses incurred in the 60 days before admission are covered if they relate to the same illness.
+3.4 Post-hospitalisation expenses. Medical expenses incurred in the 90 days after discharge are covered if they relate to the same illness.
+3.5 Day care treatment. The Company covers all day care procedures, including cataract surgery, dialysis, chemotherapy and lithotripsy, even when the stay is shorter than 24 hours.
+3.6 Cataract limit. The Company's liability for cataract surgery is limited to Rs 40,000 for each eye in one Policy Year.
+3.7 Road ambulance. Ambulance charges are covered up to Rs 2,000 for each hospitalisation.
+3.8 AYUSH treatment. Inpatient treatment under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy is covered up to the Sum Insured in a recognised AYUSH Hospital.
+3.9 Modern treatments. Robotic surgery, stereotactic radiosurgery, oral chemotherapy, immunotherapy and stem cell therapy for haematological conditions are covered up to 50 percent of the Sum Insured.
+
+SECTION 4: WAITING PERIODS
+4.1 Pre-Existing Diseases (Code Excl01). Expenses related to the treatment of a Pre-Existing Disease and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with the Company. If the Insured Person is continuously covered without any break as defined under the portability norms, the waiting period shall be reduced to the extent of prior coverage. Coverage after 36 months is subject to the disease being declared at the time of application and accepted by the Company.
+4.2 Specified Disease or Procedure Waiting Period (Code Excl02). Expenses related to the treatment of the listed conditions, surgeries and treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy. This exclusion shall not apply to claims arising due to an accident. The list is: cataract, glaucoma, hernia, hydrocele, piles, fissure, fistula, sinusitis, tonsillitis, benign prostatic hypertrophy, gall bladder and kidney stones, hysterectomy for fibroids, varicose veins, prolapsed intervertebral disc, and joint replacement due to degenerative conditions.
+4.3 30-Day Waiting Period (Code Excl03). Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded, except claims arising due to an accident, provided the same are covered. This exclusion shall not apply if the Insured Person has continuous coverage for more than twelve months.
+
+SECTION 5: PERMANENT EXCLUSIONS
+5.1 Investigation and Evaluation (Code Excl04). Expenses related to any admission primarily for diagnostics and evaluation purposes, and diagnostic expenses which are not related or not incidental to the current diagnosis and treatment, are excluded.
+5.2 Rest Cure, Rehabilitation and Respite Care (Code Excl05). Expenses related to any admission primarily for enforced bed rest and not for receiving treatment are excluded.
+5.3 Obesity or Weight Control (Code Excl06). Expenses related to surgical treatment of obesity are excluded unless the surgery is advised by a doctor, the insured is 18 or older, and the body mass index is 40 or more, or 35 or more with severe related illness.
+5.4 Cosmetic or Plastic Surgery (Code Excl08). Expenses for cosmetic or plastic surgery or any treatment to change appearance are excluded unless for reconstruction following an accident, burns or cancer, or as part of medically necessary treatment to remove a direct and immediate health risk to the insured. For this to be considered a medical necessity, it must be certified by the attending medical practitioner.
+5.5 Hazardous or Adventure Sports (Code Excl09). Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including para-jumping, rock climbing, mountaineering, rafting, motor racing and scuba diving, are excluded.
+5.6 Excluded Providers (Code Excl11). Expenses incurred towards treatment in any hospital or by any medical practitioner specifically excluded by the Company and disclosed on its website are not admissible. In life threatening situations or following an accident, expenses up to the stage of stabilisation are payable.
+5.7 Alcohol and Substance Abuse (Code Excl12). Treatment for alcoholism, drug or substance abuse or any addictive condition and its consequences is excluded.
+5.8 Refractive Error (Code Excl15). Expenses related to the treatment for correction of eyesight due to refractive error of less than 7.5 dioptres are excluded.
+5.9 Unproven Treatments (Code Excl16). Expenses related to any unproven treatment, services and supplies for or in connection with any treatment are excluded. Unproven treatments are treatments, procedures or supplies that lack significant medical documentation to support their effectiveness.
+5.10 Sterility and Infertility (Code Excl17). Expenses related to sterility and infertility, including assisted reproduction services such as IVF, are excluded.
+5.11 Maternity (Code Excl18). Medical treatment expenses traceable to childbirth, including complicated deliveries and caesarean sections, are excluded, except ectopic pregnancy. Expenses towards miscarriage, unless due to an accident, are excluded.
+5.12 Dental treatment. Dental treatment or surgery of any kind is excluded unless necessitated by an accident and requiring hospitalisation.
+
+SECTION 6: CLAIMS
+6.1 Notice of claim. Notice shall be given to the Company within 24 hours of an emergency admission and at least 48 hours before a planned admission. The Company may accept notice after this period where the delay was for reasons beyond the control of the Insured Person.
+6.2 Documents for reimbursement. Claim documents, including the discharge summary, final bill, payment receipts, prescriptions and investigation reports, should be submitted within 30 days of discharge.
+6.3 Cashless facility. Treatment may be taken in a network provider and is subject to pre-authorisation by the Company or its third party administrator.
+6.4 Co-payment. A co-payment of 10 percent applies to each admissible claim of an Insured Person who was 61 years or older when first covered.
+6.5 Non-payable items. Items such as gloves, masks, registration charges, toiletries and documentation charges listed in Annexure A are not payable when billed separately.
+
+SECTION 7: GENERAL TERMS
+7.1 Disclosure of information. The Policy shall be void and all premium paid shall be forfeited to the Company in the event of misrepresentation, misdescription or non-disclosure of any material fact by the policyholder.
+7.2 Moratorium period. After completion of 60 continuous months under the Policy, no look back shall be applied. After the expiry of the moratorium period, no claim shall be contestable except for proven fraud and permanent exclusions specified in the Policy. The Policy would however be subject to all limits, sub-limits, co-payments and deductibles as per the Policy.
+7.3 Renewal. The Policy shall ordinarily be renewable except on grounds of fraud or misrepresentation. The premium shall be paid before the end of the Grace Period to keep continuity of benefits. Coverage is not available during the Grace Period unless the premium is paid in instalments.
+7.4 Fraud. If any claim is in any respect fraudulent, or if any false statement is made in support of it, all benefits under this Policy shall be forfeited.
+7.5 Portability. The Insured Person may port the Policy to other insurers by applying at least 45 days before the renewal date, and will receive credit for waiting periods already served.
+7.6 Free look period. The Insured Person may review the terms of the Policy for 30 days from receipt of the document and return it if not acceptable.
+7.7 Cancellation. The policyholder may cancel this Policy by giving 7 days' written notice, and the Company shall refund proportionate premium for the unexpired Policy Period.
+7.8 Grievance redressal. A grievance may be sent to the Company's grievance officer. If the resolution is not satisfactory, the Insured Person may approach the Insurance Ombudsman.

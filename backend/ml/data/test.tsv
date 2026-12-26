@@ -1,0 +1,77 @@
+ped_nondisclosure	The insured's own statement to the ward doctor mentions insulin use for a decade, yet the enrolment questionnaire shows no illness.
+ped_nondisclosure	K/C/O bronchial asthma since childhood. PF - nil history. Repudiated for non disclosure.
+ped_nondisclosure	We would have declined the risk had we known about the earlier brain tumour.
+ped_nondisclosure	Facts material to underwriting were held back by the life assured's spouse while completing the form.
+ped_nondisclosure	Contrary to your declaration of good health, an angiogram dated 2019 showed a blocked artery.
+ped_nondisclosure	The previous insurer's records reveal a past claim for spinal surgery about which you said nothing.
+ped_nondisclosure	The policy is being cancelled because the health questions were answered untruthfully.
+ped_waiting	Your sugar problem is on record as pre-existing and the third year has not ended yet.
+ped_waiting	PED - DM, HTN. W/P 36M, completed 22M. Reject.
+ped_waiting	Dialysis relates to a kidney condition you already had when insurance began, for which benefits are deferred by three years.
+ped_waiting	The exclusion on known pre-existing ailments remains operative until 11 May 2027.
+ped_waiting	Benefits for conditions existing at inception accrue after thirty six months of unbroken renewal.
+ped_waiting	The stroke is a direct consequence of declared high blood pressure, still in its exclusion window.
+specific_waiting	Adenoid removal is on the two-year list.
+specific_waiting	Lap chole done in 1st policy year. Specified procedure, 24M.
+specific_waiting	Hip replacement cannot be considered until you have been with us for two full years.
+specific_waiting	We do not pay for surgery of haemorrhoids during the initial two years, whatever the cause.
+specific_waiting	Code Excl02 - listed condition, months completed: 17.
+specific_waiting	Treatment of polycystic ovaries is among illnesses with a deferred benefit of 24 months.
+initial_waiting	Chikungunya diagnosed on day 21 of a brand new policy.
+initial_waiting	Sickness in the first month after purchase is outside cover, and only injuries are considered.
+initial_waiting	Proposal accepted on 2 May; hospitalised 18 May with pneumonia; 30 day clause applies.
+initial_waiting	The member became ill before the thirty day period from first issue had expired.
+initial_waiting	Early claim: ailment surfaced within three weeks of risk commencement.
+not_necessary	Admitted for work-up of headache, all reports normal, discharged on tablets.
+not_necessary	No surgical or intensive medical intervention took place that would call for a bed in hospital.
+not_necessary	In our doctor's judgement day visits would have been adequate for the physiotherapy.
+not_necessary	Admission for MRI and EEG. Excl04.
+not_necessary	The clinical picture on arrival was not serious enough for the patient to be admitted.
+not_necessary	OPD manageable. Oral antibiotics given.
+excluded_treatment	Breast augmentation is a beauty procedure and is not insured.
+excluded_treatment	Caesarean delivery expenses do not come under the plan you hold.
+excluded_treatment	Post-mortem alcohol level was above the legal limit, attracting the intoxication exclusion.
+excluded_treatment	Skiing injury - adventure sport - excluded.
+excluded_treatment	Dentures and implants for teeth are not something the policy pays for.
+excluded_treatment	Cost of fertility injections is a standing exclusion.
+excluded_treatment	Gastric sleeve operation for weight reduction is not admissible at any time under the policy.
+unproven_treatment	The device therapy is novel and lacks controlled studies.
+unproven_treatment	Medical bodies have not endorsed this injection for arthritis, so it is viewed as experimental.
+unproven_treatment	Off-label biologic, efficacy unproven, declined.
+unproven_treatment	Hyperbaric oxygen for autism is not evidence based and is refused.
+documents_missing	Kindly note that the implant invoice we sought on two occasions has not arrived.
+documents_missing	ICP, OT notes awaited > 30 days. Claim closed.
+documents_missing	We cannot take the matter forward as the hospital's detailed bill is not on file.
+documents_missing	For lack of the information requested, we have treated your claim as withdrawn.
+documents_missing	Your response to our requirement letter is incomplete, and the ECG strips are still wanting.
+late_intimation	You rang our helpline four days after the emergency admission, whereas the limit is one day.
+late_intimation	Claim lodged on day 74 after discharge, allowed 30.
+late_intimation	Advance notice of the planned operation was not given to the TPA.
+late_intimation	The belated filing of your claim deprives us of the chance to verify the hospital stay.
+late_intimation	Reporting of the event was unduly delayed.
+policy_lapsed	You had stopped paying premium by then, so nothing was in force.
+policy_lapsed	Risk ceased on 30 June; treatment began on 4 July.
+policy_lapsed	Your daughter had been removed from the policy before she was treated.
+policy_lapsed	The renewal came through nine days late and the operation fell in between.
+deduction	Gloves, sanitiser, file charges - Rs 8,430 cut as non-payables.
+deduction	You selected a suite, and charges linked to the room were scaled down accordingly.
+deduction	The policy limits stent cost and the difference is to your account.
+deduction	The first Rs 25,000 of every claim is yours to bear.
+deduction	Surgeon's charges appear inflated and were restricted to the customary rate in the city.
+deduction	Balance sum insured was nil after the earlier claim.
+facility	The patient spent eleven hours in the hospital, short of a full day.
+facility	The centre is a physiotherapy clinic without inpatient facilities or a resident doctor.
+facility	This hospital figures in the list of providers from whom we do not accept claims.
+facility	Bed strength of 7 in a metro town does not meet the hospital definition.
+none	Our records show the hospital raised a final bill on the day of discharge.
+none	The undersigned has been authorised to convey the decision of the company.
+none	Please retain this communication for your records.
+none	Mr. Das is covered along with his wife and two children.
+none	You can track your claim on our mobile app.
+none	The following observations were made on perusal of the file.
+none	If you have any new facts to present, you may write to us for a review.
+none	Surgery was performed by Dr. Kulkarni on the second day of admission.
+none	We thank you for your patience while the claim was under review.
+none	Enclosed is a copy of the policy schedule.
+none	The sum insured under the policy is Rs 5,00,000.
+none	This has reference to your request for reimbursement of hospital expenses.
