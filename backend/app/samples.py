@@ -27,7 +27,11 @@ def letter_bytes(name: str) -> bytes:
     return (FOLDER / f"{name}.txt").read_bytes()
 
 
+def pdf_path(name: str) -> Path:
+    return FOLDER / f"{name}.pdf"
+
+
 @lru_cache(maxsize=1)
 def sample_policy():
     """Read once. All four samples share a policy, so later runs skip the embedding step."""
-    return read_policy((FOLDER / "policy.txt").read_bytes())
+    return read_policy(pdf_path("policy").read_bytes())

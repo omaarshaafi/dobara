@@ -559,12 +559,12 @@ def build_timeline(ctx: Context) -> CoverTimeline | None:
     if ctx.months is None:
         return None
     markers = []
-    relevant = {Ground.PED_NONDISCLOSURE, Ground.PED_WAITING, Ground.SPECIFIC_WAITING, Ground.INITIAL_WAITING}
-    if not relevant & set(ctx.grounds):
-        return None
     for g, label in ((Ground.SPECIFIC_WAITING, "Listed diseases"), (Ground.PED_WAITING, "Pre-existing diseases")):
         if g in ctx.grounds and (limit := waiting_months(ctx.clause_for(g))):
             markers.append(TimelineMarker(label=label, months=limit, passed=ctx.months >= limit, source="policy"))
-    markers.append(TimelineMarker(label="Non-disclosure can no longer be raised", months=MORATORIUM_MONTHS,
-                                  passed=ctx.months >= MORATORIUM_MONTHS, source="rule"))
+    if Ground.PED_NONDISCLOSURE in ctx.grounds:
+        markers.append(TimelineMarker(label="Non-disclosure can no longer be raised", months=MORATORIUM_MONTHS,
+                                      passed=ctx.months >= MORATORIUM_MONTHS, source="rule"))
+    if not markers:
+        return None
     return CoverTimeline(start=ctx.facts.cover_start, event=ctx.facts.admission_date, months=ctx.months, markers=markers)

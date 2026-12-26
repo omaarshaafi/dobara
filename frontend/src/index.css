@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@import "@fontsource-variable/anek-latin/standard.css";
+@import "@fontsource-variable/source-serif-4/wght.css";
+
+/* Anek Devanagari, cut down to the letters of the wordmark: 254 KB becomes a few. */
+@font-face { font-family: "Dobara Wordmark"; src: url("./dobara-wordmark.woff2") format("woff2"); font-weight: 100 800; font-display: block; }
+
+/* Colour says where a statement comes from, like the copies of a triplicate form:
+   pink is the insurer's letter, green is your policy, yellow is the rules. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-ground: #eef1f6;
+  --color-paper: #ffffff;
+  --color-ink: #1b2559;
+  --color-soft: #525c86;
+  --color-line: #cbd3e3;
+  --color-track: #dfe4ee;
+  --color-context: #8a93a8;
+  --color-action: #2436c7;
+  --color-action-deep: #1a289c;
+  --color-wash: #e6e9fb;
+  --color-letter: #fbd5dc;
+  --color-letter-deep: #b3294b;
+  --color-policy: #cde8d8;
+  --color-policy-deep: #1f6b47;
+  --color-rule: #fce98f;
+  --color-rule-deep: #7a5b00;
+  --font-sans: "Anek Latin Variable", system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", Georgia, serif;
+  --font-hindi: "Dobara Wordmark", "Nirmala UI", sans-serif;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+}
+
+@layer base {
+  html { color-scheme: light; scroll-behavior: smooth; }
+  body { background: var(--color-ground); color: var(--color-ink); font-size: 1.0625rem; line-height: 1.5; }
+  h1, h2, h3 { font-stretch: 84%; font-weight: 700; line-height: 1.08; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  button, summary, label[for], select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--color-action); outline-offset: 2px; border-radius: 3px; }
+  ::selection { background: var(--color-rule); }
+}
+
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.75rem; padding: .4rem 1.1rem;
+    border-radius: var(--radius-md); font-weight: 600; transition: background-color .15s, border-color .15s; }
+  .btn-main { background: var(--color-action); color: #fff; }
+  .btn-main:hover:not(:disabled) { background: var(--color-action-deep); }
+  .btn-main:disabled { background: var(--color-context); }
+  .btn-line { border: 1.5px solid var(--color-ink); background: var(--color-paper); }
+  .btn-line:hover:not(:disabled) { background: var(--color-wash); }
+  .btn-line:disabled { opacity: .5; }
+  .link { color: var(--color-action); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+  .link:hover { color: var(--color-action-deep); text-decoration-thickness: 2.5px; }
+  .field { width: 100%; min-height: 2.75rem; padding: .45rem .7rem; background: var(--color-paper); border: 1.5px solid var(--color-context);
+    border-radius: var(--radius-md); }
+  .field:focus { outline: 3px solid var(--color-action); outline-offset: 0; border-color: var(--color-action); }
+  .sheet { background: var(--color-paper); box-shadow: 0 0 0 1px var(--color-line); }
+  .slip-letter { background: var(--color-letter); }
+  .slip-policy { background: var(--color-policy); }
+  .slip-rule { background: var(--color-rule); }
+  .slip-facts { background: var(--color-wash); }
+  .mark { background: var(--color-letter); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: .1em 0; }
+  .mark-on { background: #f39fb0; }
+}
+
+/* Movement only. Nothing is hidden while it waits to animate, so the page reads the same if it never runs. */
+@keyframes stamp { from { transform: rotate(-9deg) scale(1.45); } to { transform: rotate(-9deg) scale(1); } }
+@keyframes slip { from { transform: translateX(24px); } to { transform: none; } }
+.stamp { transform: rotate(-9deg); animation: stamp .3s .25s cubic-bezier(.2, .8, .3, 1) both; }
+.slip-in { animation: slip .45s cubic-bezier(.2, .8, .3, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

@@ -22,10 +22,32 @@ def test_upload_to_appeal(client, finish):
     assert len(case["clauses"]) == 45
 
 
+@pytest.mark.parametrize("key,level", [("moratorium", "strong"), ("exclusion", "weak"), ("documents", "arguable")])
+def test_downloaded_pdfs_can_be_uploaded(client, finish, key, level):
+    files = {n: (f"{n}.pdf", client.get(f"/api/samples/{k}.pdf").content) for n, k in (("letter", key), ("policy", "policy"))}
+    case = finish(client.post("/api/cases", files=files).json()["id"])
+    assert case["analysis"]["verdict"]["level"] == level
+    assert len(case["clauses"]) == 45 and max(c["page"] for c in case["clauses"]) > 1
+
+
 def test_letter_without_a_policy_still_works(client, finish):
     text = client.get("/api/samples/documents/letter").text
     case = finish(client.post("/api/cases", data={"letter_text": text}).json()["id"])
     assert case["status"] == "ready" and case["analysis"]["findings"]
+
+
+def test_policy_can_be_added_later(client, finish):
+    text = client.get("/api/samples/wrong_clause/letter").text
+    case = finish(client.post("/api/cases", data={"letter_text": text}).json()["id"])
+    assert case["analysis"]["citations"][0]["verdict"] == "no_policy"
+    url = f"/api/cases/{case['id']}/policy"
+    client.post(url, files={"policy": ("bad.pdf", b"%PDF-1.4 broken")})
+    kept = finish(case["id"])
+    assert kept["status"] == "ready" and kept["warnings"] and kept["analysis"] and not kept["clauses"]
+    client.post(url, files={"policy": ("policy.txt", (BACKEND_DIR / "samples" / "policy.txt").read_bytes())})
+    full = finish(case["id"])
+    assert full["analysis"]["citations"][0]["verdict"] == "mismatch"
+    assert not full["warnings"] and full["analysis"]["verdict"]["level"] == "strong"
 
 
 def test_letter_is_required(client):
@@ -60,6 +82,18 @@ def test_edited_letter_is_checked(client, ready):
     d["paragraphs"][1]["text"] += " You owe me Rs 9,99,999."
     r = client.put(f"/api/cases/{ready['id']}/draft", json={"subject": d["subject"], "paragraphs": d["paragraphs"]}).json()
     assert not r["checks"][1]["ok"] and "999999" in r["checks"][1]["problem"]
+
+
+def test_recording_a_complaint_keeps_the_edited_letter(client, ready):
+    d = ready["analysis"]["draft"]
+    d["paragraphs"][0]["text"] = "My own opening."
+    client.put(f"/api/cases/{ready['id']}/draft", json={"subject": d["subject"], "paragraphs": d["paragraphs"]})
+    facts = {**ready["facts"], "complaint_date": "2026-12-01"}
+    r = client.put(f"/api/cases/{ready['id']}/facts", json={"facts": facts}).json()
+    assert r["analysis"]["draft"]["paragraphs"][0]["text"] == "My own opening."
+    assert r["analysis"]["route"][0]["state"] == "done"
+    known = {e["id"] for e in r["analysis"]["evidence"]}
+    assert all(set(p["cites"]) <= known for p in r["analysis"]["draft"]["paragraphs"])
 
 
 def test_docx(client, ready):

@@ -62,6 +62,7 @@ def _warm_up() -> None:
 app = FastAPI(title="Dobara", version="1.0.0", lifespan=lifespan, docs_url="/api/docs", openapi_url="/api/openapi.json",
               redoc_url=None)
 api = APIRouter(prefix="/api")
+COMPLAINT_DATES = {"complaint_date", "complaint_reply_date"}
 _hits: dict[str, deque[float]] = defaultdict(deque)
 
 SECURITY_HEADERS = {
@@ -192,6 +193,16 @@ def sample_letter(key: str) -> Response:
     return Response(samples.letter_bytes(s["file"]), media_type="text/plain; charset=utf-8")
 
 
+@api.get("/samples/{key}.pdf")
+def sample_pdf(key: str) -> FileResponse:
+    """The samples as files, for trying the upload form."""
+    s = samples.sample(key)
+    if not s and key != "policy":
+        raise HTTPException(404, "There is no such sample.")
+    name = "policy" if key == "policy" else s["file"]
+    return FileResponse(samples.pdf_path(name), media_type="application/pdf", filename=f"sample_{name}.pdf")
+
+
 @api.post("/samples/{key}", status_code=202)
 def start_sample(key: str, request: Request) -> dict:
     s = samples.sample(key)
@@ -228,6 +239,38 @@ def get_case(case_id: str, request: Request) -> Case:
     return _load(request, case_id)[0]
 
 
+def _process_policy(store: Store, case: Case, policy: bytes) -> None:
+    vectors = None
+    before = case.model_copy(deep=True)
+    try:
+        case.clauses, index, case.warnings = read_policy(policy)
+        vectors = pack_vectors(index)
+        analyse(case, index)
+        case.status = "ready"
+    except UnreadableDocument as exc:
+        case = before.model_copy(update={"status": "ready", "policy_name": None, "warnings": [str(exc)]})
+    except Exception:
+        log.exception("Adding a policy failed")
+        case = before.model_copy(update={
+            "status": "ready", "policy_name": None, "warnings": ["We could not check that policy. Try adding it again."]})
+    if store.exists(case.id):
+        store.save(case, vectors)
+
+
+@api.post("/cases/{case_id}/policy", status_code=202)
+async def add_policy(case_id: str, request: Request, policy: UploadFile = File(...)) -> dict:
+    case, _ = _load(request, case_id)
+    _ready(case)
+    received = await _bytes(policy, None, "policy")
+    if not received:
+        raise HTTPException(422, "Choose your policy document.")
+    data, name = received
+    case.policy_name, case.status, case.stage = name, "processing", "Reading your policy, clause by clause"
+    _store(request).save(case)
+    request.app.state.pool.submit(_process_policy, _store(request), case, data)
+    return {"id": case.id}
+
+
 @api.delete("/cases/{case_id}", status_code=204)
 def delete_case(case_id: str, request: Request) -> None:
     if not _store(request).delete(case_id):
@@ -244,16 +287,20 @@ def update_facts(case_id: str, body: FactsUpdate, request: Request) -> Case:
             raise HTTPException(422, "The admission date is before cover began. Check both dates.")
         if f.complaint_date and f.complaint_reply_date and f.complaint_reply_date < f.complaint_date:
             raise HTTPException(422, "The reply date is before the date you complained. Check both dates.")
-        for name in type(f).model_fields:
-            if getattr(f, name) != getattr(case.facts, name):
-                case.fact_sources[name] = FactSource(quote="Entered by you", method="user")
-                if getattr(f, name) is None:
-                    del case.fact_sources[name]
+        changed = {n for n in type(f).model_fields if getattr(f, n) != getattr(case.facts, n)}
+        for name in changed:
+            case.fact_sources[name] = FactSource(quote="Entered by you", method="user")
+            if getattr(f, name) is None:
+                del case.fact_sources[name]
         case.facts = f
         if body.grounds is not None:
             case.ground_override = list(dict.fromkeys(body.grounds))
         index = unpack_index(case.clauses, vectors) if vectors and case.clauses else None
-        analyse(case, index)
+        # Complaint dates move the deadlines, not the arguments, so the letter and any edits to it stay.
+        letter = case.analysis.draft if changed <= COMPLAINT_DATES and body.grounds is None else None
+        analyse(case, index, use_llm=letter is None)
+        if letter:
+            case.analysis.draft = letter
         _store(request).save(case)
         return case
 
