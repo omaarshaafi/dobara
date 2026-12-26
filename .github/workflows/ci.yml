@@ -1,0 +1,41 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - run: python -m app.ml.embedder
+      - run: ruff check .
+      - run: pytest -q
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t dobara .
+      - name: Run a sample case with the memory and CPU of the free host
+        run: |
+          docker run -d --name dobara --memory 512m --memory-swap 512m --cpus 0.5 -p 8000:8000 dobara
+          timeout 90 sh -c 'until curl -fs localhost:8000/api/health; do sleep 1; done'
+          curl -fs localhost:8000/ | grep -q '<div id="root">'
+          curl -fsO localhost:8000/api/samples/policy.pdf
+          curl -fs -o letter.pdf localhost:8000/api/samples/moratorium.pdf
+          id=$(curl -fs -F letter=@letter.pdf -F policy=@policy.pdf localhost:8000/api/cases | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
+          timeout 90 sh -c "until curl -fs localhost:8000/api/cases/$id | grep -q '\"level\":\"strong\"'; do sleep 1; done"
+          docker stats --no-stream --format '{{.MemUsage}}' dobara
+      - if: failure()
+        run: docker logs dobara

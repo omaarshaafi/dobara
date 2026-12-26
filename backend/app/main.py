@@ -236,7 +236,9 @@ async def create_case(
 
 @api.get("/cases/{case_id}")
 def get_case(case_id: str, request: Request) -> Case:
-    return _load(request, case_id)[0]
+    case = _load(request, case_id)[0]
+    # The page polls this while a case runs. It needs the stage then, not the whole policy.
+    return case.model_copy(update={"clauses": []}) if case.status == "processing" else case
 
 
 def _process_policy(store: Store, case: Case, policy: bytes) -> None:

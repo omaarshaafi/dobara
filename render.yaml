@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dobara
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      # Optional. Without it, everything except reading photos and scans works on the built-in models.
+      - key: ANTHROPIC_API_KEY
+        sync: false

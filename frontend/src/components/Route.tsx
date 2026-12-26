@@ -27,7 +27,7 @@ export function RouteSteps({ data, onSave, saving }: { data: Case; onSave: (f: F
               <h3 className="text-2xl">{s.title}</h3>
               <p className="mt-0.5 font-semibold">
                 {STATE[s.state]}
-                {s.opens && s.state !== "done" && s.state !== "closed" && <span className="font-normal">. Opens {day(s.opens)}</span>}
+                {s.opens && s.state === "later" && <span className="font-normal">. Opens {day(s.opens)}</span>}
                 {s.due && s.state !== "done" && <span className="font-normal">. Last date {day(s.due)}</span>}
               </p>
               <p className="mt-1.5 max-w-prose">{s.detail}</p>

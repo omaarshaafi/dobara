@@ -34,7 +34,7 @@
 }
 
 @layer base {
-  html { color-scheme: light; scroll-behavior: smooth; }
+  html { color-scheme: light; }
   body { background: var(--color-ground); color: var(--color-ink); font-size: 1.0625rem; line-height: 1.5; }
   h1, h2, h3 { font-stretch: 84%; font-weight: 700; line-height: 1.08; text-wrap: balance; }
   p { text-wrap: pretty; }
@@ -74,6 +74,5 @@
 .slip-in { animation: slip .45s cubic-bezier(.2, .8, .3, 1) both; }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }

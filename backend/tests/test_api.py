@@ -81,7 +81,7 @@ def test_edited_letter_is_checked(client, ready):
     d = ready["analysis"]["draft"]
     d["paragraphs"][1]["text"] += " You owe me Rs 9,99,999."
     r = client.put(f"/api/cases/{ready['id']}/draft", json={"subject": d["subject"], "paragraphs": d["paragraphs"]}).json()
-    assert not r["checks"][1]["ok"] and "999999" in r["checks"][1]["problem"]
+    assert not r["checks"][1]["ok"] and "9,99,999" in r["checks"][1]["problem"]
 
 
 def test_recording_a_complaint_keeps_the_edited_letter(client, ready):

@@ -64,11 +64,12 @@ def verify(paragraphs: list[Paragraph], evidence: list[Evidence], facts: Facts, 
             checks[-1] = Check(paragraph=i, ok=False, problem=f"The date {shown} is not in the evidence cited.")
             continue
         body = _without_dates(p.text)
-        digits = {n.replace(",", "").rstrip(".") for n in NUMBER.findall(body)}
-        stray = digits - _numbers(support)
+        known = _numbers(support)
+        written = dict.fromkeys(n.rstrip(".,") for n in NUMBER.findall(body))
+        stray = [n for n in written if n.replace(",", "") not in known]
         if stray:
-            checks[-1] = Check(
-                paragraph=i, ok=False, problem=f"The figure {', '.join(sorted(stray))} is not in the evidence cited.")
+            what = f"The figure {stray[0]} is" if len(stray) == 1 else f"The figures {' and '.join(stray)} are"
+            checks[-1] = Check(paragraph=i, ok=False, problem=f"{what} not in the evidence cited.")
             continue
         if LEGAL.search(p.text) and not any(by_id[c].source in {"rule", "policy"} for c in p.cites):
             checks[-1] = Check(

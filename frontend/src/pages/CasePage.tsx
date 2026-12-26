@@ -41,13 +41,14 @@ export function CasePage() {
     let live = true;
     let timer: ReturnType<typeof setTimeout>;
     let misses = 0;
+    let wait = 500;
     const poll = async () => {
       try {
         const next = await api.get(id);
         if (!live) return;
         misses = 0;
         accept(next);
-        if (next.status === "processing") timer = setTimeout(poll, 600);
+        if (next.status === "processing") timer = setTimeout(poll, (wait = Math.min(wait * 1.2, 2500)));
       } catch (e) {
         if (!live) return;
         const err = e as ApiError;

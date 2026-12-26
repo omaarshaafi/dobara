@@ -66,7 +66,7 @@ export function Details({ data, onSave, saving }: { data: Case; onSave: (f: Fact
       <section aria-labelledby="details" className="sheet p-5 sm:p-6">
         <div className="flex items-center justify-between gap-4">
           <h3 id="details" className="text-xl">What we read from the letter</h3>
-          <button type="button" className="link min-h-8" onClick={open}>Correct this</button>
+          <button type="button" className="link min-h-8 shrink-0" onClick={open}>Correct this</button>
         </div>
         <dl className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
           <div className="sm:col-span-2">

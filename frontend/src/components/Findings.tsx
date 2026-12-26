@@ -16,7 +16,7 @@ export function Findings({ data, active, onPick, onSave, onPolicy, saving }: {
   const a = data.analysis!;
   return (
     <div className="space-y-9">
-      {GROUPS.map((g) => {
+      {(a.verdict.level === "weak" ? [GROUPS[1], GROUPS[0], GROUPS[2]] : GROUPS).map((g) => {
         const items = a.findings.filter((f) => f.stance === g.stance);
         if (!items.length) return null;
         return (

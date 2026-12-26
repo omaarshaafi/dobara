@@ -130,22 +130,23 @@
   "queries": 65,
   "clauses": 45,
   "interval": [
-   0.832,
-   0.967
+   0.722,
+   0.903
   ],
   "bm25": 0.415,
   "dense": 0.492,
   "hybrid": 0.523,
-  "ours": 0.923
+  "given_reason": 0.923,
+  "ours": 0.831
  },
  "audit": {
-  "right_citations": 65,
-  "wrong_citations": 2718,
-  "false_accusations": 0,
-  "right_unclear": 0,
-  "caught": 0.916,
-  "wrong_unclear": 0.063,
-  "missed": 0.021
+  "right_citations": 61,
+  "wrong_citations": 2551,
+  "false_accusations": 2,
+  "right_unclear": 1,
+  "caught": 0.906,
+  "wrong_unclear": 0.065,
+  "missed": 0.029
  },
  "questions": {
   "answerable": 13,

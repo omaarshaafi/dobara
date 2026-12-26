@@ -21,7 +21,7 @@ from sklearn.metrics import accuracy_score, f1_score, precision_recall_fscore_su
 from sklearn.pipeline import make_pipeline
 
 from app.engine import qa
-from app.engine.audit import MISMATCH_GAP, SUPPORT_GAP, PolicyMatcher
+from app.engine.audit import MISMATCH_GAP, REASON_MIN, SUPPORT_GAP, PolicyMatcher
 from app.engine.pipeline import analyse_new
 from app.engine.verify import verify
 from app.ingest.reader import read_pages
@@ -74,17 +74,28 @@ def classifier() -> dict:
 
 
 def clause_work() -> tuple[dict, dict]:
+    """Clause search and citation audit, run as the app runs them: on the predicted reason.
+
+    A sentence whose reason is missed counts as a failed search. The audit never sees it, because
+    the app would not have found a reason to check.
+    """
     clauses, index, _ = sample_policy()
     refs = [c.ref for c in clauses]
     matcher = PolicyMatcher(clauses, index)
     rows = [(t, g) for t, g in zip(*load("test.tsv"), strict=True) if g != "none"]
     hits: dict[str, int] = defaultdict(int)
     right_cited, wrong_cited = defaultdict(int), defaultdict(int)
-    for text, ground in rows:
+    predictions = get_classifier().predict([t for t, _ in rows])
+    audited = 0
+    for (text, ground), predicted in zip(rows, predictions, strict=True):
         family = FAMILIES[ground]
         for mode in ("bm25", "dense", "hybrid"):
             hits[mode] += refs[index.search(spell_out(text), 1, mode)[0].index] in family
-        g = Ground(ground)
+        hits["given_reason"] += refs[int(matcher.scores(text, Ground(ground)).argmax())] in family
+        g = predicted.ground
+        if g is None or predicted.confidence < REASON_MIN:
+            continue
+        audited += 1
         scores = matcher.scores(text, g)
         best = scores.max()
         hits["ours"] += refs[int(scores.argmax())] in family
@@ -107,7 +118,7 @@ def clause_work() -> tuple[dict, dict]:
     search = {"queries": n, "clauses": len(clauses), "interval": interval(hits["ours"], n),
               **{k: round(v / n, 3) for k, v in hits.items()}}
     audit = {
-        "right_citations": n, "wrong_citations": wrong,
+        "right_citations": audited, "wrong_citations": wrong,
         "false_accusations": right_cited["mismatch"], "right_unclear": right_cited["unclear"],
         "caught": round(wrong_cited["mismatch"] / wrong, 3), "wrong_unclear": round(wrong_cited["unclear"] / wrong, 3),
         "missed": round(wrong_cited["supports"] / wrong, 3),

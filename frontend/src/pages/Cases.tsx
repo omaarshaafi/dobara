@@ -9,7 +9,7 @@ const VERDICT = { strong: ["Strong", "bg-policy"], arguable: ["Worth contesting"
 
 function left(iso: string): string {
   const hours = Math.floor((Date.parse(iso) - Date.now()) / 3_600_000);
-  return hours < 1 ? "Deleted within the hour" : `Deleted in ${hours} ${hours === 1 ? "hour" : "hours"}`;
+  return hours < 1 ? "deleted within the hour" : `deleted in ${hours} ${hours === 1 ? "hour" : "hours"}`;
 }
 
 export function Cases() {
