@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-26",
+ "classifier": {
+  "train": 256,
+  "test": 77,
+  "classes": 13,
+  "accuracy": 0.909,
+  "interval": [
+   0.824,
+   0.955
+  ],
+  "macro_f1": 0.914,
+  "baseline_accuracy": 0.766,
+  "baseline_macro_f1": 0.783,
+  "confident_share": 0.818,
+  "confident_accuracy": 0.968,
+  "per_class": [
+   {
+    "label": "Amount cut by a limit or deduction",
+    "f1": 0.833,
+    "n": 6
+   },
+   {
+    "label": "Documents not submitted",
+    "f1": 1.0,
+    "n": 5
+   },
+   {
+    "label": "Treatment excluded by the policy",
+    "f1": 0.75,
+    "n": 7
+   },
+   {
+    "label": "Hospital or length of stay does not qualify",
+    "f1": 1.0,
+    "n": 4
+   },
+   {
+    "label": "First 30 days of the policy",
+    "f1": 0.889,
+    "n": 5
+   },
+   {
+    "label": "Insurer told too late",
+    "f1": 0.909,
+    "n": 5
+   },
+   {
+    "label": "No reason stated",
+    "f1": 0.88,
+    "n": 12
+   },
+   {
+    "label": "Hospital stay not medically necessary",
+    "f1": 1.0,
+    "n": 6
+   },
+   {
+    "label": "Illness not disclosed when buying",
+    "f1": 1.0,
+    "n": 7
+   },
+   {
+    "label": "Pre-existing disease waiting period",
+    "f1": 0.909,
+    "n": 6
+   },
+   {
+    "label": "Policy lapsed or not in force",
+    "f1": 0.857,
+    "n": 4
+   },
+   {
+    "label": "Waiting period for a listed disease",
+    "f1": 1.0,
+    "n": 6
+   },
+   {
+    "label": "Unproven or experimental treatment",
+    "f1": 0.857,
+    "n": 4
+   }
+  ],
+  "errors": [
+   {
+    "text": "The stroke is a direct consequence of declared high blood pressure, still in its exclusion window.",
+    "expected": "Pre-existing disease waiting period",
+    "got": "Treatment excluded by the policy",
+    "confidence": 0.42
+   },
+   {
+    "text": "Chikungunya diagnosed on day 21 of a brand new policy.",
+    "expected": "First 30 days of the policy",
+    "got": "No reason stated",
+    "confidence": 0.54
+   },
+   {
+    "text": "Post-mortem alcohol level was above the legal limit, attracting the intoxication exclusion.",
+    "expected": "Treatment excluded by the policy",
+    "got": "Amount cut by a limit or deduction",
+    "confidence": 0.45
+   },
+   {
+    "text": "Hyperbaric oxygen for autism is not evidence based and is refused.",
+    "expected": "Unproven or experimental treatment",
+    "got": "Treatment excluded by the policy",
+    "confidence": 0.7
+   },
+   {
+    "text": "Your daughter had been removed from the policy before she was treated.",
+    "expected": "Policy lapsed or not in force",
+    "got": "Treatment excluded by the policy",
+    "confidence": 0.42
+   },
+   {
+    "text": "The first Rs 25,000 of every claim is yours to bear.",
+    "expected": "Amount cut by a limit or deduction",
+    "got": "No reason stated",
+    "confidence": 0.81
+   },
+   {
+    "text": "We thank you for your patience while the claim was under review.",
+    "expected": "No reason stated",
+    "got": "Insurer told too late",
+    "confidence": 0.53
+   }
+  ]
+ },
+ "search": {
+  "queries": 65,
+  "clauses": 45,
+  "interval": [
+   0.832,
+   0.967
+  ],
+  "bm25": 0.415,
+  "dense": 0.492,
+  "hybrid": 0.523,
+  "ours": 0.923
+ },
+ "audit": {
+  "right_citations": 65,
+  "wrong_citations": 2718,
+  "false_accusations": 0,
+  "right_unclear": 0,
+  "caught": 0.916,
+  "wrong_unclear": 0.063,
+  "missed": 0.021
+ },
+ "questions": {
+  "answerable": 13,
+  "found_in_top3": 12,
+  "answered": 13,
+  "off_topic": 8,
+  "refused": 6
+ },
+ "verifier": {
+  "clean": 22,
+  "false_alarms": 0,
+  "tampered": 77,
+  "caught": 77,
+  "by_kind": [
+   {
+    "label": "Changed a date",
+    "n": 6,
+    "caught": 6
+   },
+   {
+    "label": "Added an invented amount",
+    "n": 22,
+    "caught": 22
+   },
+   {
+    "label": "Added an uncited rule",
+    "n": 22,
+    "caught": 22
+   },
+   {
+    "label": "Changed a figure",
+    "n": 3,
+    "caught": 3
+   },
+   {
+    "label": "Invented a source",
+    "n": 14,
+    "caught": 14
+   },
+   {
+    "label": "Legal claim with no source",
+    "n": 10,
+    "caught": 10
+   }
+  ]
+ }
+}
